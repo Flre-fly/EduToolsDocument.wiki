@@ -1,1 +1,1 @@
-- [fork한 repository 최신화]()
+- [fork한 repository 최신화](https://github.com/Flre-fly/EduToolsDocument/wiki/fork%ED%95%9C-repository-%EC%B5%9C%EC%8B%A0%ED%99%94)
